@@ -1,0 +1,12 @@
+{
+  "title": "My App",
+  "language": "en",
+  "design_size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "start_page": "home",
+  "font": null,
+  "screen_fraction": 0.9
+}

@@ -1,0 +1,15 @@
+{
+  "title": "settings",
+  "background": "background",
+  "buttons": [
+    {
+      "id": "back",
+      "text": "back",
+      "x": 810,
+      "y": 830,
+      "width": 300,
+      "height": 100,
+      "action": "goto:home"
+    }
+  ]
+}

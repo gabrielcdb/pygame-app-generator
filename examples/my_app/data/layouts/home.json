@@ -1,0 +1,23 @@
+{
+  "title": "app_title",
+  "background": "background",
+  "buttons": [
+    {
+      "id": "hello",
+      "text": "hello",
+      "x": 810,
+      "y": 410,
+      "width": 300,
+      "height": 100
+    },
+    {
+      "id": "quit",
+      "text": "quit",
+      "x": 810,
+      "y": 570,
+      "width": 300,
+      "height": 100,
+      "action": "quit"
+    }
+  ]
+}

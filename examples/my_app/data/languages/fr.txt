@@ -1,0 +1,5 @@
+# Textes en français : une entrée "clé = texte" par ligne.
+hello = Bonjour
+quit = Quitter
+back = Retour
+app_title = My App

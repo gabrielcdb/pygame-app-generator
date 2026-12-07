@@ -1,0 +1,5 @@
+# English texts: one "key = text" entry per line.
+hello = Hello
+quit = Quit
+back = Back
+app_title = My App
