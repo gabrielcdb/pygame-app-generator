@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pygame-appgen"
+version = "1.0.0"
+description = "Generate ready-to-run pygame application skeletons: pages, colour themes and language files, from the CLI or a visual editor."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "gabrielcdb" }]
+requires-python = ">=3.10"
+dependencies = ["pygame-ce>=2.4"]
+keywords = ["pygame", "scaffolding", "code-generator", "template", "gui"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Code Generators",
+    "Topic :: Games/Entertainment",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov", "ruff>=0.6"]
+
+[project.scripts]
+pygame-appgen = "pygame_appgen.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pygame_appgen*"]
+
+[tool.setuptools.package-data]
+pygame_appgen = ["templates/*.py", "templates/app/**/*"]
+
+[tool.setuptools.exclude-package-data]
+pygame_appgen = ["**/__pycache__/*", "**/*.pyc"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+extend-exclude = ["examples"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["integration: end-to-end tests that generate and run applications"]
