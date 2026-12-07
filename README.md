@@ -104,7 +104,7 @@ For custom behaviour, edit the page module:
 ```python
 def on_click(button: Button, ctx: AppContext) -> str | None:
     if button.id == "play":
-        return "game"          # open pages/game.py
+        return "game"  # open pages/game.py
     return default_action(button)  # goto:/quit from the layout
 ```
 
@@ -132,8 +132,9 @@ The library can also be used from Python:
 from pathlib import Path
 from pygame_appgen import AppSpec, ButtonSpec, add_page, generate_app
 
-spec = AppSpec("Quiz", buttons=[ButtonSpec("play", 810, 490, 300, 100, label="Play",
-                                           action="goto:game")])
+spec = AppSpec(
+    "Quiz", buttons=[ButtonSpec("play", 810, 490, 300, 100, label="Play", action="goto:game")]
+)
 app_dir = generate_app(spec, Path("projects"))
 add_page(app_dir, "game")
 ```
